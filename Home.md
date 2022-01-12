@@ -1,7 +1,7 @@
 Welkom bij de Coding the Curbs wiki!
 
 Vind je weg door het Development Lifecycle in de wiki:
-- [Analyse](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/wiki/Analyse)
+- [Analyse](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Analyse)
 - [Debriefing](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/wiki/Debriefing)
 - [Ontwerp](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/wiki/Ontwerp)
 - [Bouwen](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/wiki/Bouwen)
