@@ -6,7 +6,7 @@ Eerst had ik de website van Coding the Curbs bekeken. Hier heb ik opgemerkt dat 
 
 Bij de briefing van CTC werd een prototype laten zien van de app. In die app was een nieuwe kleur gebruikt die ze in de website niet hebben gebruikt. Die kleur wil in mijn eigen website gebruiken, omdat het een moderne kleur is door de gradient. Het is een opvallende kleur en dat past bij hun kernwoorden: spannender, opvallender en visueler.
 
-### Nieuwe gradient kleur die CTC heeft bedacht
+### Nieuwe gradient kleur die CTC erbij heeft bedacht
 ![Schermafbeelding 2022-01-12 135703](https://user-images.githubusercontent.com/69635977/149232752-ffa2b82d-79ac-4a89-8a76-f8e8c9cf8194.png)
 
 
