@@ -12,4 +12,8 @@ Bij de briefing van CTC werd een prototype laten zien van de app. In die app was
 ### Donkere blauwe kleur
 ![Schermafbeelding 2022-01-12 231659](https://user-images.githubusercontent.com/69635977/149233238-ebfd1781-db00-4943-9218-7143f84560be.png)
 
+### Hier zijn alle kleuren van CTC
+![Schermafbeelding 2022-01-12 233308](https://user-images.githubusercontent.com/69635977/149233689-a46c9843-05a8-43e3-a3d5-1e60c55a75cd.png)
+
+
 
