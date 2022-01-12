@@ -9,5 +9,5 @@ Vind je weg door het Development Lifecycle in de wiki:
 - [Integreren](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Integreren)
 
 Vind je weg door de repository:
-- [Code](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow)
-- [Issues](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/issues)
+- [Code](https://github.com/DphnZwp/the-startup-coding-the-curbs)
+- [Issues](https://github.com/DphnZwp/the-startup-coding-the-curbs/issues)
