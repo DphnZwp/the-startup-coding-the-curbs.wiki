@@ -4,7 +4,7 @@ Eerst had ik de website van Coding the Curbs bekeken. Hier heb ik opgemerkt dat 
 ### Code van de website van CTC
 ![Schermafbeelding 2022-01-12 133643](https://user-images.githubusercontent.com/69635977/149143552-70c37249-8459-45ed-a14e-de58be3ca1ed.png)
 
-Bij de briefing van CTC werd een prototype laten zien van de app. De primary kleur in de website is paars. Maar in de app was een nieuwe kleur gebruikt die ze niet in de website niet hebben gebruikt. Die nieuwe kleur is een gradient kleur met paars en blauw. De nieuwe gradient kleur wil in mijn eigen website gebruiken, omdat het een moderne kleur is door de gradient. Het is een opvallende kleur en dat past bij hun kernwoorden: spannender, opvallender en visueler. Ook hebben ze een donkere blauwe kleur die bijna zwart is. Voor de rest hebben ze ook een accent kleur.
+De briefing van CTC was goed te begrijpen. Bij de briefing van CTC werd een prototype laten zien van de app. Ik vond het fijn dat ze veel content hebben gestuurd. Zo kon ik makkelijk analyseren wat ze hadden en wat ze willen. De primary kleur in de website is paars. Maar in de app was een nieuwe kleur gebruikt die ze niet in de website niet hebben gebruikt. Die nieuwe kleur is een gradient kleur met paars en blauw. De nieuwe gradient kleur wil in mijn eigen website gebruiken, omdat het een moderne kleur is door de gradient. Het is een opvallende kleur en dat past bij hun kernwoorden: spannender, opvallender en visueler. Ook hebben ze een donkere blauwe kleur die bijna zwart is. Voor de rest hebben ze ook een accent kleur.
 
 ### Nieuwe gradient kleur die CTC erbij heeft bedacht
 ![Schermafbeelding 2022-01-12 135703](https://user-images.githubusercontent.com/69635977/149232752-ffa2b82d-79ac-4a89-8a76-f8e8c9cf8194.png)
