@@ -1,4 +1,4 @@
-* Team: Team: Daphne Zwuup en Chaan Soekana
+* Team: Team: Daphne Zwuup, Chaan Soekana
 * Datum: 11 januari 2022
 * Project: Redesign Coding the Curbs Website
 * Opdrachtgever: Iskandar Tange
