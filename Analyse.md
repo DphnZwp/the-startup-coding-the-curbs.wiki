@@ -1,4 +1,4 @@
-## Analyseren
+## Voorbereiding en Analyseren
 Eerst had ik de website van Coding the Curbs bekeken. Hier heb ik opgemerkt dat ze veel ingewikkelde classen gebruiken die niet nodig zijn.
 
 ![Schermafbeelding 2022-01-12 133643](https://user-images.githubusercontent.com/69635977/149143552-70c37249-8459-45ed-a14e-de58be3ca1ed.png)
