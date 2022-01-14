@@ -15,6 +15,9 @@ De briefing van CTC was goed te begrijpen. Bij de briefing van CTC werd een prot
 ### Alle kleuren van CTC
 ![Schermafbeelding 2022-01-12 233308](https://user-images.githubusercontent.com/69635977/149233689-a46c9843-05a8-43e3-a3d5-1e60c55a75cd.png)
 
+## Doelgroep
+De belangrijkste doelgroepen van de website zijn steden (overtuigen en informeren) en gebruikers (informeren).
+
 ## Voorbereiding interacties en animaties
 Ze willen een website met interacties. Dus ik had op google naar voorbeelden gezocht om te kijken naar verschillende interacties. Ik wil een auto animatie maken voor de foto onder de hero. Waarbij je de animatie uit kan zetten met een toggle knop. Ik had ook een leuke javascript interactie gevonden waarbij de tekst de muis in 3d volgt. Die wil ik op een makkelijke manier namaken. Voor de rest wil ik een horizontale scroll of een draggable slider maken voor de updates section.
 
