@@ -6,7 +6,7 @@ Vind je weg door het Development Lifecycle in de wiki:
 - [Ontwerp](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Ontwerp)
 - [Bouwen](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Bouwen)
 - [Integreren](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Integreren)
-- [🧪 Testen](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Testen)
+- [Testen](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Testen)
 
 Vind je weg door de repository:
 - [Code](https://github.com/DphnZwp/the-startup-coding-the-curbs)
