@@ -1,5 +1,5 @@
 ## Het testen van de eerste iteratie
-Toen ik website live had gezet was ik erachter gekomen dat de hoogte van de gif er anders uitzag. Nadat 
+Toen ik website live had gezet was ik erachter gekomen dat de hoogte van de gif er anders uitzag. Ook werkte position: fixed; voor de header niet. 
 
 ### Website live
 ![Schermafbeelding 2022-01-14 153255](https://user-images.githubusercontent.com/69635977/149634102-ba125e49-0673-4551-8489-43a9b4658346.png)
