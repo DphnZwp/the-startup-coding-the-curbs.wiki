@@ -5,8 +5,8 @@ Vind je weg door het Development Lifecycle in de wiki:
 - [Debriefing](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/wiki/Debriefing)
 - [Ontwerp](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Ontwerp)
 - [Bouwen](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Bouwen)
-- [Testen](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Testen)
 - [Integreren](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Integreren)
+- [🧪 Testen](https://github.com/DphnZwp/the-startup-coding-the-curbs/wiki/Testen)
 
 Vind je weg door de repository:
 - [Code](https://github.com/DphnZwp/the-startup-coding-the-curbs)
