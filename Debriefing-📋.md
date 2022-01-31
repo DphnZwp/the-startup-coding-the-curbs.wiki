@@ -25,11 +25,9 @@ De huidige website is gemaakt toen ‘Coding the Curbs’ nog alleen een concept
 Herontwerp van de CTC website waarbij helder naar voren komt wie ze zijn, wat ze doen en hoe ze dat doen.
 
 ## Randvoorwaarden
-- Een landingspagina (homepagina).
-- Een aparte detailpagina (hier kunnen de functies in).
-- Een aparte privacy pagina.
-- Een aparte over ons pagina mag wel, maar het hoeft niet.
-- Een aparte contact pagina.
+- Responsive design is een pré. Desktop is het belangrijkste.
+- Focus op interactie
+- Huisstijl staat in de brandbook, we mogen hiervan afwijken als we hier andere ideeën over hebben en het kunnen beargumenteren.
 
 ## Oplevering
-Op 23 december 2021, leveren wij een responsive website met een goede flow, die gebaseerd is op de huisstijl, op voor de opdrachtgever.
+Op 23 december 2021, leveren wij een nieuwe website op.
